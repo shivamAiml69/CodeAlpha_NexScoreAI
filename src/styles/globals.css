@@ -1,0 +1,17 @@
+
+/* ── Dropdown / Select Fix ─────────────────────────────── */
+select option {
+  background-color: #1a1625;
+  color: #ffffff;
+}
+
+select {
+  color: #ffffff;
+  background-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0d0a1a; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
